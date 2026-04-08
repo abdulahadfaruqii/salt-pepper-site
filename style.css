@@ -1,0 +1,115 @@
+#navbar {
+    display: flex;
+    justify-content: space-around;
+    background-color: #000000;
+    align-items: center;
+    padding: 8px;
+}
+
+#onlinebutton {
+    padding: 12px;
+    border-radius: 50px;
+    background-color: red;
+    color: white;
+}
+
+#navdiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 8px
+}
+
+nav {
+    margin-right: 5px
+}
+
+a {
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+#cart-icon {
+    background-color: black;
+    color: #fff;
+    font-size: larger;
+    margin: 5px;
+    border: 0px;
+}
+
+#img-div {
+    display: flex;
+    /* background-image: url("https://static.tossdown.com/images/e891a33a-030e-4b91-aa93-2997cc5781fc.webp"); */
+    background-size: cover;
+    background-color: aqua;
+}
+
+#hero-img {
+    /* background-size: cover; */
+    width: 100%;
+
+}
+
+
+#text-saltPepper {
+    text-align: center;
+    color: #fff;
+    font-size: 22px;
+
+}
+
+body {
+    background-color: #000000;
+}
+
+#salt-pepper-container {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    margin-top: 10px;
+}
+
+#text-saltPepper-right {
+    text-align: left;
+    color: #fff;
+    /* flex: 1; */
+    font-size: 22px;
+    width: 30%;
+}
+
+#card-img {
+    object-fit: cover;
+    /* background-size: cover; */
+    width: 300px;
+    height: 500px;
+
+}
+
+p {
+    color: aliceblue;
+}
+
+#card {
+    margin: 10px;
+    text-align: center;
+}
+
+#category {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+}
+
+#category-text{
+    color: #fff;
+    text-align: center;
+    font-size: 32px;
+
+}
+#p-text-pepper{
+    font-size:18px;
+    font-family:'Times New Roman', Times, serif;
+    color: gray;
+}
